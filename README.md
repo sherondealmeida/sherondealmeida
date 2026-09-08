@@ -1,6 +1,6 @@
-## Hello!
-# I'm Sheron De Almeida, a 2<sup>nd</sup> year undergraduate at the University of Colombo, Sri Lanka.
-I'm interested in statistics and its applications in the field of medicine, particularly dermatology.
+# Hello!
+### I'm Sheron De Almeida, a second year undergraduate at the University of Colombo, Sri Lanka.
+### I'm interested in statistics and its applications in the field of medicine, particularly dermatology.
 
 <!--
 **sherondealmeida/sherondealmeida** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
